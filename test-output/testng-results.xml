@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="32" passed="30" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-26T16:26:58 EDT" name="Suite" finished-at="2026-03-26T16:26:58 EDT" duration-ms="200">
+    <groups>
+    </groups>
+    <test started-at="2026-03-26T16:26:58 EDT" name="Test" finished-at="2026-03-26T16:26:58 EDT" duration-ms="200">
+      <class name="testNGDemo.TestSenario2">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario2@3023df74]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario2@3023df74]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario2@3023df74]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario2@3023df74]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario2@3023df74]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario2 -->
+      <class name="fass.sd.automation.Swaglabs">
+        <test-method signature="tc01_validate_login_functionality_valid_credentials()[pri:0, instance:fass.sd.automation.Swaglabs@3c19aaa5]" started-at="2026-03-26T16:26:58 EDT" name="tc01_validate_login_functionality_valid_credentials" finished-at="2026-03-26T16:26:58 EDT" duration-ms="16" status="FAIL">
+          <exception class="java.lang.Error">
+            <message>
+              <![CDATA[Unresolved compilation problems: 
+WebDriver cannot be resolved to a type
+ChromeDriver cannot be resolved to a type
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Error: Unresolved compilation problems: 
+WebDriver cannot be resolved to a type
+ChromeDriver cannot be resolved to a type
+
+at fass.sd.automation.Swaglabs.tc01_validate_login_functionality_valid_credentials(Swaglabs.java:12)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Error -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_validate_login_functionality_valid_credentials -->
+      </class> <!-- fass.sd.automation.Swaglabs -->
+      <class name="testNGDemo.TestSenario4">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario4@799f10e1]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario4@799f10e1]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario4@799f10e1]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario4@799f10e1]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario4@799f10e1]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario4 -->
+      <class name="org.xyz.sd.automation.FirstAutomation">
+        <test-method signature="tc01_validate_login_functionality_valid_credentials()[pri:0, instance:org.xyz.sd.automation.FirstAutomation@4c371370]" started-at="2026-03-26T16:26:58 EDT" name="tc01_validate_login_functionality_valid_credentials" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="FAIL">
+          <exception class="java.lang.Error">
+            <message>
+              <![CDATA[Unresolved compilation problems: 
+WebDriver cannot be resolved to a type
+ChromeDriver cannot be resolved to a type
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Error: Unresolved compilation problems: 
+WebDriver cannot be resolved to a type
+ChromeDriver cannot be resolved to a type
+
+at org.xyz.sd.automation.FirstAutomation.tc01_validate_login_functionality_valid_credentials(FirstAutomation.java:12)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Error -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_validate_login_functionality_valid_credentials -->
+      </class> <!-- org.xyz.sd.automation.FirstAutomation -->
+      <class name="testNGDemo.TestSenario3">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario3@145f66e3]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario3@145f66e3]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario3@145f66e3]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario3@145f66e3]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario3@145f66e3]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario3 -->
+      <class name="testNGDemo.TestSenario6">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario6@689604d9]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario6@689604d9]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario6@689604d9]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario6@689604d9]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario6@689604d9]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario6 -->
+      <class name="testNGDemo.TestSenario5">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario5@18078bef]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario5@18078bef]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario5@18078bef]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario5@18078bef]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario5@18078bef]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario5 -->
+      <class name="testNGDemo.TestSenario">
+        <test-method signature="fifth_testcase()[pri:0, instance:testNGDemo.TestSenario@35d019a3]" started-at="2026-03-26T16:26:58 EDT" name="fifth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fifth_testcase -->
+        <test-method signature="first_testcase()[pri:0, instance:testNGDemo.TestSenario@35d019a3]" started-at="2026-03-26T16:26:58 EDT" name="first_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- first_testcase -->
+        <test-method signature="fourth_testcase()[pri:0, instance:testNGDemo.TestSenario@35d019a3]" started-at="2026-03-26T16:26:58 EDT" name="fourth_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fourth_testcase -->
+        <test-method signature="second_testcase()[pri:0, instance:testNGDemo.TestSenario@35d019a3]" started-at="2026-03-26T16:26:58 EDT" name="second_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- second_testcase -->
+        <test-method signature="third_testcase()[pri:0, instance:testNGDemo.TestSenario@35d019a3]" started-at="2026-03-26T16:26:58 EDT" name="third_testcase" finished-at="2026-03-26T16:26:58 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- third_testcase -->
+      </class> <!-- testNGDemo.TestSenario -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

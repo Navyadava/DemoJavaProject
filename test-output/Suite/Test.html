@@ -1,0 +1,325 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>30/2/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Mar 26 16:26:58 EDT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (200 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='fass.sd.automation.Swaglabs.tc01_validate_login_functionality_valid_credentials()'><b>tc01_validate_login_functionality_valid_credentials</b><br>Test class: fass.sd.automation.Swaglabs</td>
+<td><div><pre>java.lang.Error: Unresolved compilation problems: 
+	WebDriver cannot be resolved to a type
+	ChromeDriver cannot be resolved to a type
+
+	at fass.sd.automation.Swaglabs.tc01_validate_login_functionality_valid_credentials(Swaglabs.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace81412691", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace81412691'><pre>java.lang.Error: Unresolved compilation problems: 
+	WebDriver cannot be resolved to a type
+	ChromeDriver cannot be resolved to a type
+
+	at fass.sd.automation.Swaglabs.tc01_validate_login_functionality_valid_credentials(Swaglabs.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>fass.sd.automation.Swaglabs@3c19aaa5</td></tr>
+<tr>
+<td title='org.xyz.sd.automation.FirstAutomation.tc01_validate_login_functionality_valid_credentials()'><b>tc01_validate_login_functionality_valid_credentials</b><br>Test class: org.xyz.sd.automation.FirstAutomation</td>
+<td><div><pre>java.lang.Error: Unresolved compilation problems: 
+	WebDriver cannot be resolved to a type
+	ChromeDriver cannot be resolved to a type
+
+	at org.xyz.sd.automation.FirstAutomation.tc01_validate_login_functionality_valid_credentials(FirstAutomation.java:12)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace777379084", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace777379084'><pre>java.lang.Error: Unresolved compilation problems: 
+	WebDriver cannot be resolved to a type
+	ChromeDriver cannot be resolved to a type
+
+	at org.xyz.sd.automation.FirstAutomation.tc01_validate_login_functionality_valid_credentials(FirstAutomation.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>org.xyz.sd.automation.FirstAutomation@4c371370</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testNGDemo.TestSenario2.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario2</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario2@3023df74</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario4.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario4</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario4@799f10e1</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario3.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario3</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario3@145f66e3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario@35d019a3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario@35d019a3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario5.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario5</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario5@18078bef</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario4.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario4</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario4@799f10e1</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario3.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario3</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario3@145f66e3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario4.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario4</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario4@799f10e1</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario4.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario4</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario4@799f10e1</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario5.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario5</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario5@18078bef</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario4.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario4</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario4@799f10e1</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario6.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario6</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario6@689604d9</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario5.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario5</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario5@18078bef</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario3.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario3</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario3@145f66e3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario6.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario6</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario6@689604d9</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario2.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario2</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario2@3023df74</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario6.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario6</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario6@689604d9</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario2.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario2</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario2@3023df74</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario6.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario6</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario6@689604d9</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario3.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario3</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario3@145f66e3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario@35d019a3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario3.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario3</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario3@145f66e3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario.third_testcase()'><b>third_testcase</b><br>Test class: testNGDemo.TestSenario</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario@35d019a3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario5.second_testcase()'><b>second_testcase</b><br>Test class: testNGDemo.TestSenario5</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario5@18078bef</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario6.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario6</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario6@689604d9</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario5.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario5</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario5@18078bef</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario.fifth_testcase()'><b>fifth_testcase</b><br>Test class: testNGDemo.TestSenario</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario@35d019a3</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario2.fourth_testcase()'><b>fourth_testcase</b><br>Test class: testNGDemo.TestSenario2</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario2@3023df74</td></tr>
+<tr>
+<td title='testNGDemo.TestSenario2.first_testcase()'><b>first_testcase</b><br>Test class: testNGDemo.TestSenario2</td>
+<td></td>
+<td>0</td>
+<td>testNGDemo.TestSenario2@3023df74</td></tr>
+</table><p>
+</body>
+</html>
